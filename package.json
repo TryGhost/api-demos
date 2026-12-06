@@ -18,8 +18,8 @@
     "@playwright/test": "1.65.2",
     "@tryghost/helpers": "1.1.111",
     "c8": "12.0.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "vite": "8.4.1",
     "vitest": "5.1.2"
   },
