@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.65.2",
-    "@tryghost/helpers": "1.1.111",
+    "@tryghost/helpers": "1.1.112",
     "c8": "12.0.0",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
@@ -24,8 +24,8 @@
     "vitest": "5.1.2"
   },
   "dependencies": {
-    "@tryghost/admin-api": "1.14.16",
-    "@tryghost/content-api": "1.12.15",
+    "@tryghost/admin-api": "1.14.17",
+    "@tryghost/content-api": "1.12.16",
     "bluebird": "3.7.2",
     "jwks-client": "2.1.0",
     "lodash": "4.18.1",
