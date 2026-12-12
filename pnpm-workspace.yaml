@@ -4,4 +4,4 @@
 # patched 11.0.10. Remove once test-exclude or c8 ships patched ranges.
 overrides:
   'glob@13': 14.0.6
-  'minimatch@>=10 <11.0.10': 11.0.10
+  'minimatch@>=10 <11.0.10': 11.0.12
