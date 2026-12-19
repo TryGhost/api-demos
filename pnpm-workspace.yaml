@@ -3,5 +3,5 @@
 # The minimatch selector is a range so it also lifts 11.x releases below the
 # patched 11.0.10. Remove once test-exclude or c8 ships patched ranges.
 overrides:
-  'glob@13': 14.0.6
+  'glob@13': 14.0.9
   'minimatch@>=10 <11.0.10': 11.0.10
