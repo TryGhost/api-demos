@@ -15,11 +15,11 @@
     "format": "oxfmt ."
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@tryghost/helpers": "1.1.112",
     "c8": "12.0.0",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "vite": "8.4.4",
     "vitest": "5.1.2"
   },
